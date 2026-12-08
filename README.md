@@ -134,6 +134,7 @@ Author - Uday Sharma
 | [1254-number-of-closed-islands](https://github.com/udaysharma24/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/udaysharma24/Leetcode/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/udaysharma24/Leetcode/tree/master/1288-remove-covered-intervals) |
+| [1300-sum-of-mutated-array-closest-to-target](https://github.com/udaysharma24/Leetcode/tree/master/1300-sum-of-mutated-array-closest-to-target) |
 | [1331-rank-transform-of-an-array](https://github.com/udaysharma24/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1338-reduce-array-size-to-the-half](https://github.com/udaysharma24/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1386-cinema-seat-allocation](https://github.com/udaysharma24/Leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -583,6 +584,7 @@ Author - Uday Sharma
 | [1051-height-checker](https://github.com/udaysharma24/Leetcode/tree/master/1051-height-checker) |
 | [1094-car-pooling](https://github.com/udaysharma24/Leetcode/tree/master/1094-car-pooling) |
 | [1288-remove-covered-intervals](https://github.com/udaysharma24/Leetcode/tree/master/1288-remove-covered-intervals) |
+| [1300-sum-of-mutated-array-closest-to-target](https://github.com/udaysharma24/Leetcode/tree/master/1300-sum-of-mutated-array-closest-to-target) |
 | [1331-rank-transform-of-an-array](https://github.com/udaysharma24/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1338-reduce-array-size-to-the-half](https://github.com/udaysharma24/Leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/udaysharma24/Leetcode/tree/master/1451-rearrange-words-in-a-sentence) |
@@ -742,6 +744,7 @@ Author - Uday Sharma
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/udaysharma24/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1046-max-consecutive-ones-iii](https://github.com/udaysharma24/Leetcode/tree/master/1046-max-consecutive-ones-iii) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/udaysharma24/Leetcode/tree/master/1056-capacity-to-ship-packages-within-d-days) |
+| [1300-sum-of-mutated-array-closest-to-target](https://github.com/udaysharma24/Leetcode/tree/master/1300-sum-of-mutated-array-closest-to-target) |
 | [1408-find-the-smallest-divisor-given-a-threshold](https://github.com/udaysharma24/Leetcode/tree/master/1408-find-the-smallest-divisor-given-a-threshold) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/udaysharma24/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/udaysharma24/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |

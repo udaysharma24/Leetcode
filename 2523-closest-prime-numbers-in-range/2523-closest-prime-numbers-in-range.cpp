@@ -4,11 +4,10 @@ public:
         vector<bool> prime(right+1,true);
         prime[0]=false;
         prime[1]=false;
-        for(int i=left; i<=right; i++){
-            for(int j=2; j<=sqrt(i); j++){
-                if(i%j==0){
-                    prime[i]=false;
-                    break;
+        for(int i=2; i*i<=right; i++){
+            if(prime[i]){
+                for(int j=i*i; j<=right; j+=i){
+                    prime[j]=false;
                 }
             }
         }

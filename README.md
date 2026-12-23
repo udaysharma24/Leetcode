@@ -320,6 +320,7 @@ Author - Uday Sharma
 | [2032-largest-odd-number-in-string](https://github.com/udaysharma24/Leetcode/tree/master/2032-largest-odd-number-in-string) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/udaysharma24/Leetcode/tree/master/2165-smallest-value-of-the-rearranged-number) |
 | [2235-add-two-integers](https://github.com/udaysharma24/Leetcode/tree/master/2235-add-two-integers) |
+| [2523-closest-prime-numbers-in-range](https://github.com/udaysharma24/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
 | [2544-alternating-digit-sum](https://github.com/udaysharma24/Leetcode/tree/master/2544-alternating-digit-sum) |
 | [2719-count-of-integers](https://github.com/udaysharma24/Leetcode/tree/master/2719-count-of-integers) |
 | [2867-count-valid-paths-in-a-tree](https://github.com/udaysharma24/Leetcode/tree/master/2867-count-valid-paths-in-a-tree) |
@@ -1198,6 +1199,7 @@ Author - Uday Sharma
 | [0204-count-primes](https://github.com/udaysharma24/Leetcode/tree/master/0204-count-primes) |
 | [1492-the-kth-factor-of-n](https://github.com/udaysharma24/Leetcode/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/udaysharma24/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2523-closest-prime-numbers-in-range](https://github.com/udaysharma24/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
 | [2867-count-valid-paths-in-a-tree](https://github.com/udaysharma24/Leetcode/tree/master/2867-count-valid-paths-in-a-tree) |
 | [3044-most-frequent-prime](https://github.com/udaysharma24/Leetcode/tree/master/3044-most-frequent-prime) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/udaysharma24/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -1436,14 +1438,17 @@ Author - Uday Sharma
 ## Primality Test
 |  |
 | ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/udaysharma24/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
 | [3044-most-frequent-prime](https://github.com/udaysharma24/Leetcode/tree/master/3044-most-frequent-prime) |
 ## Sieve Theory
 |  |
 | ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/udaysharma24/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
 | [3044-most-frequent-prime](https://github.com/udaysharma24/Leetcode/tree/master/3044-most-frequent-prime) |
 ## Prime Number Sieve
 |  |
 | ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/udaysharma24/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
 | [3044-most-frequent-prime](https://github.com/udaysharma24/Leetcode/tree/master/3044-most-frequent-prime) |
 ## Database
 |  |
